@@ -156,5 +156,5 @@ a:focus-visible {
 .links {
   list-style: none;
   padding: 0;
-  margin: 1.5rem 0 0;   /* was: margin: 0 0 1.75rem; */
+  margin: 2rem 0 0;   /* was: margin: 0 0 1.75rem; */
 }
